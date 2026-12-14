@@ -833,7 +833,7 @@ def plot_statistics(computed_ds: xr.Dataset,
                 # Lines to draw for this model: (dataset key, legend label, line style, marker)
                 if stat == 'mean':
                     lines = [(f"{label}_model_mean_{var}", f"{label} model", '-', '^'),
-                             (f"{label}_obs_mean_{var}", f"{label} obs", '--', 'o')]
+                             (f"{label}_obs_mean_{var}", f"Spotter buoy obs ({label} matchup)", '--', 'o')]
                 else:
                     lines = [(f"{label}_{stat}_{var}", label, '-', '^')]
 
